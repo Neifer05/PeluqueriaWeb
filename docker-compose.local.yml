@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_ENDPOINT_CITAS: ${VITE_ENDPOINT_CITAS:-}
+    ports:
+      - "8080:80"
+    restart: unless-stopped
